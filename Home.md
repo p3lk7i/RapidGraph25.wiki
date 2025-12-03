@@ -1,5 +1,5 @@
 
-# Palabra427 (PLB427) DDL Language Specification
+# FSCN - Fast Simple Component Notation
 
 **Author:** [Pablo427](https://github.com/FSMN)  
 **License:** Apache Version 2.0
