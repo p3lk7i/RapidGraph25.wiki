@@ -16,7 +16,7 @@ The core idea of RapidGraph is to define system components through the connectio
 
 ## 3. Examples
 
-![RapidGraph diagram](symbols.png)
+![RapidGraph diagram](https://raw.githubusercontent.com/p3lk7i/RapidGraph25/main/symbols.png)
 
 
 
