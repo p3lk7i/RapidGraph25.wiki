@@ -14,7 +14,7 @@ Modern information systems require multiple components, often consisting of a mi
 
 The core idea of RapidGraph is to define system components through the connections between them rather than by explicitly naming each node. Instead, symbolic badges on the connecting lines identify the type or role of each component. Surprisingly, this minimalist approach brings significant clarity to complex systems by emphasizing relationships over detailed labels, making models easier to understand and more intuitive.
 
-## 3. Examples
+## 3. Defined symbols (ofcourse anybody can extend that or chang meaning)
 
 ![RapidGraph diagram](https://raw.githubusercontent.com/p3lk7i/RapidGraph25/main/symbols.png)
 
