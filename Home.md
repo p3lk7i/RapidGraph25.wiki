@@ -21,3 +21,12 @@ The core idea of RapidGraph is to define system components through the connectio
 ## 4. Example schema
 
 ![RapidGraph diagram](https://raw.githubusercontent.com/p3lk7i/RapidGraph25/main/System.png)
+
+We see here that BOT sync data between SAP and database. Blazor app done in server side talk to database and also to API. REST api talk to database.
+We don't have to describe boxes in any way we just use symbols on arrows to show what type of component is on the other end. In strang way I found 
+that clear and easy to follow :)
+
+## 5. Summary
+
+The proposed graphical notation can be a base for modeling and creation of companion tools that will implement it. I found it easy to follow after 
+understanding the symbols it become easy to identify schema of the systems. 
